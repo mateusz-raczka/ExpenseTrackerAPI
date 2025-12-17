@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker", "ExpenseTracker\ExpenseTracker.csproj", "{7EC96266-A3A4-488C-9263-1E456C055FE8}"
+	ProjectSection(ProjectDependencies) = postProject
+		{2A93110D-C459-47FE-85BB-0B9FDB0EDD44} = {2A93110D-C459-47FE-85BB-0B9FDB0EDD44}
+		{BAA9E1FB-1879-4309-ADF0-17543A10DCAA} = {BAA9E1FB-1879-4309-ADF0-17543A10DCAA}
+		{BCA534D6-4E85-40F9-B3E5-F9E6ABCBA01C} = {BCA534D6-4E85-40F9-B3E5-F9E6ABCBA01C}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker.Application", "ExpenseTracker.Application\ExpenseTracker.Application.csproj", "{BCA534D6-4E85-40F9-B3E5-F9E6ABCBA01C}"
+	ProjectSection(ProjectDependencies) = postProject
+		{2A93110D-C459-47FE-85BB-0B9FDB0EDD44} = {2A93110D-C459-47FE-85BB-0B9FDB0EDD44}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker.Core", "ExpenseTracker.Core\ExpenseTracker.Core.csproj", "{2A93110D-C459-47FE-85BB-0B9FDB0EDD44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker.Infrastructure", "ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj", "{BAA9E1FB-1879-4309-ADF0-17543A10DCAA}"
+	ProjectSection(ProjectDependencies) = postProject
+		{2A93110D-C459-47FE-85BB-0B9FDB0EDD44} = {2A93110D-C459-47FE-85BB-0B9FDB0EDD44}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7EC96266-A3A4-488C-9263-1E456C055FE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7EC96266-A3A4-488C-9263-1E456C055FE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7EC96266-A3A4-488C-9263-1E456C055FE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7EC96266-A3A4-488C-9263-1E456C055FE8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCA534D6-4E85-40F9-B3E5-F9E6ABCBA01C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCA534D6-4E85-40F9-B3E5-F9E6ABCBA01C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCA534D6-4E85-40F9-B3E5-F9E6ABCBA01C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCA534D6-4E85-40F9-B3E5-F9E6ABCBA01C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A93110D-C459-47FE-85BB-0B9FDB0EDD44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A93110D-C459-47FE-85BB-0B9FDB0EDD44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A93110D-C459-47FE-85BB-0B9FDB0EDD44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A93110D-C459-47FE-85BB-0B9FDB0EDD44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BAA9E1FB-1879-4309-ADF0-17543A10DCAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAA9E1FB-1879-4309-ADF0-17543A10DCAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAA9E1FB-1879-4309-ADF0-17543A10DCAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAA9E1FB-1879-4309-ADF0-17543A10DCAA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {656FCDB7-8E7D-4640-8A2D-1ADCB64C07CE}
+	EndGlobalSection
+EndGlobal
